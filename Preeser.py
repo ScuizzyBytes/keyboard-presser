@@ -49,7 +49,7 @@ Button1.place(x= 160, y= 20)
 Button2 = ctk.CTkButton(root, text="2", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("2"))
 Button2.place(x= 260, y= 20)
 
-Button3 = ctk.CTkButton(root, text="3", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("3"), command= lambda: count!=count)s
+Button3 = ctk.CTkButton(root, text="3", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("3"), command= lambda: count!=count)
 Button3.place(x= 360, y= 20)
 
 Button4 = ctk.CTkButton(root, text="4", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("4"))
