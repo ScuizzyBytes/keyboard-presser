@@ -1,4 +1,5 @@
 import customtkinter as ctk
+import pyautogui
 
 root = ctk.CTk()
 
@@ -7,11 +8,7 @@ root.resizable(False, False)
 
 root.attributes("-alpha", 0.85)
 
-import pyautogui
-
-
-import pyautogui
-
+count = false
 
 def press_key(key_name):
     # Словарь сопоставления текста с кнопки с именами клавиш в pyautogui
@@ -52,7 +49,7 @@ Button1.place(x= 160, y= 20)
 Button2 = ctk.CTkButton(root, text="2", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("2"))
 Button2.place(x= 260, y= 20)
 
-Button3 = ctk.CTkButton(root, text="3", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("3"))
+Button3 = ctk.CTkButton(root, text="3", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("3"), command= lambda: count!=count)s
 Button3.place(x= 360, y= 20)
 
 Button4 = ctk.CTkButton(root, text="4", font=("Arial",60, "bold"), width=80, height=80, fg_color="#047016", text_color="#19254a",hover_color= "#00cc66", command= lambda: press_key("4"))
